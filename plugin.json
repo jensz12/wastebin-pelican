@@ -1,0 +1,16 @@
+{
+    "id": "wastebin-uploader",
+    "name": "Wastebin Uploader",
+    "author": "Jens",
+    "version": "1.0.0",
+    "description": "Upload server console logs to a wastebin instance",
+    "category": "plugin",
+    "namespace": "Jens\\WastebinUploader",
+    "class": "WastebinUploaderPlugin",
+    "panels": [
+        "server"
+    ],
+    "panel_version": null,
+    "api_version": 1,
+    "composer_packages": null
+}
