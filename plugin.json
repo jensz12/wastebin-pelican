@@ -2,7 +2,7 @@
     "id": "wastebin-uploader",
     "name": "Wastebin Uploader",
     "author": "Jens",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Upload server console logs to a wastebin instance",
     "category": "plugin",
     "namespace": "Jens\\WastebinUploader",

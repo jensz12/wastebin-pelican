@@ -18,6 +18,9 @@ Settings are stored in the panel's `.env` as `WASTEBIN_UPLOADER_URL`,
 
 ## Notes
 
-- Wings only returns the last 100 lines of console output, so that is what gets uploaded.
+- Uploads everything the console on the page is showing, exactly like the console's own
+  download button (needs Pelican v1.0.0 or newer). On older panels it falls back to the
+  last 100 lines, which is all Wings hands out.
+- Very long output is trimmed to the newest ~800,000 characters (Livewire's 1 MB request limit).
 - ANSI colour codes are stripped before upload.
 - The button is shown to anyone allowed to view the server console.
